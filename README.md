@@ -1,7 +1,5 @@
 <div align="center">
 
-# 🙏 ALHAMDULILLAH
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Subro+Sutradhar;MERN+Stack+Developer;Computer+Science+Student;Passionate+Full+Stack+Developer" />
 
 </div>
